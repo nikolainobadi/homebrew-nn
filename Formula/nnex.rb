@@ -1,18 +1,18 @@
 class Nnex < Formula
   desc "Release automation for Swift libraries, CLI tools, macOS apps, and iOS apps"
   homepage "https://github.com/nikolainobadi/nnex-releases"
-  version "0.8.0"
+  version "0.8.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/nikolainobadi/nnex-releases/releases/download/0.8.0/nnex-arm64.tar.gz"
-      sha256 "d3f89b7a0afd06c28f5f6cf2bc375e98aeab2fb78779892f4a9e400c9fc240f6"
+      url "https://github.com/nikolainobadi/nnex-releases/releases/download/0.8.1/nnex-arm64.tar.gz"
+      sha256 "4e8e13c94167e053aa00d952acd74152282532a25db180e2010c90be09d87b58"
     end
 
     on_intel do
-      url "https://github.com/nikolainobadi/nnex-releases/releases/download/0.8.0/nnex-x86_64.tar.gz"
-      sha256 "3d5742da31b3793704f47f94098494970ed9b7c5b23b146518bf46e1aeb5d9ff"
+      url "https://github.com/nikolainobadi/nnex-releases/releases/download/0.8.1/nnex-x86_64.tar.gz"
+      sha256 "3871f22e8e886786787099e19685aa1c46f17a88b32a311a7e77c69b6adcfd11"
     end
   end
 
