@@ -1,18 +1,18 @@
 class Nnai < Formula
   desc "Tool to manage AI agents"
   homepage "https://github.com/nikolainobadi/nnai-releases"
-  version "0.0.4"
+  version "0.0.5"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/nikolainobadi/nnai-releases/releases/download/0.0.4/nnai-arm64.tar.gz"
-      sha256 "71d22d26425e90c4b3bd18cc6a3711349acc003e70a3153027a6c15d6d176268"
+      url "https://github.com/nikolainobadi/nnai-releases/releases/download/0.0.5/nnai-arm64.tar.gz"
+      sha256 "39ce3cb21c4bc017e1b2da4951210df7502d12d36a482b931d4db3df5c480e31"
     end
 
     on_intel do
-      url "https://github.com/nikolainobadi/nnai-releases/releases/download/0.0.4/nnai-x86_64.tar.gz"
-      sha256 "47efd3c50ba26bb46e7a2e59408eab6fda3d7f17c22b0f2b00c24596fc6af1dc"
+      url "https://github.com/nikolainobadi/nnai-releases/releases/download/0.0.5/nnai-x86_64.tar.gz"
+      sha256 "cb5676f129770aab15976985ee2680329ac9994484263d35c42a0359bceb830f"
     end
   end
 
