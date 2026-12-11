@@ -1,8 +1,8 @@
 cask "shellboss" do
-  version "0.13.0"
-  sha256 "51adc28c8e3ea2fbbc5ddf148dc40efc788ca12efb5bc68088ca042b35bd1eaa"
+  version "0.13.1"
+  sha256 "caf0fec1bbf3b6c0cb54ae9379f09c9cf5b8a70ce096f02f1ea8819af7eaca8d"
 
-  url "https://github.com/nikolainobadi/ShellBoss-releases/releases/download/0.13.0/ShellBoss-0.13.0.zip"
+  url "https://github.com/nikolainobadi/ShellBoss-releases/releases/download/0.13.1/ShellBoss-0.13.1.zip"
   name "ShellBoss"
   desc "Tabbed terminal with per-tab todos, saved files and Claude Code integration"
   homepage "https://github.com/nikolainobadi/ShellBoss-releases"
