@@ -1,18 +1,18 @@
 class Nnpurge < Formula
   desc "Free disk space by clearing Xcode build data and Swift Package Manager caches"
   homepage "https://github.com/nikolainobadi/nnpurge-releases"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/nikolainobadi/nnpurge-releases/releases/download/0.1.0/nnpurge-arm64.tar.gz"
-      sha256 "6af9d0c3d240d27339ca8a644d31ddd2a67808a1e59eceffe7f6e37d26b2e4c9"
+      url "https://github.com/nikolainobadi/nnpurge-releases/releases/download/0.2.0/nnpurge-arm64.tar.gz"
+      sha256 "e2c62a8cd2ee942e5651f307d570d7569c08c280512614f390d58567fdc6070d"
     end
 
     on_intel do
-      url "https://github.com/nikolainobadi/nnpurge-releases/releases/download/0.1.0/nnpurge-x86_64.tar.gz"
-      sha256 "05390542a9ef76f8e0899f967534a4b5b7816644769922c16cf29cf5a0aabf8e"
+      url "https://github.com/nikolainobadi/nnpurge-releases/releases/download/0.2.0/nnpurge-x86_64.tar.gz"
+      sha256 "c3796132c1b09d287d0087fc409815da12c0ee720ba1f2a603e1a6416e78288d"
     end
   end
 
