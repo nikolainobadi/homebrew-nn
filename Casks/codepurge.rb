@@ -1,8 +1,8 @@
 cask "codepurge" do
-  version "0.1.0"
-  sha256 "31c8a7fe9a11dcab02dffdad9123b0d7e3985941c6297048bbc439826d3a6933"
+  version "0.1.1"
+  sha256 "3176e005cb49ce264913aba22fe0057cf3ad4638aec341b84833db08eff4961e"
 
-  url "https://github.com/nikolainobadi/CodePurge-releases/releases/download/0.1.0/CodePurge-0.1.0.zip"
+  url "https://github.com/nikolainobadi/CodePurge-releases/releases/download/0.1.1/CodePurge-0.1.1.zip"
   name "CodePurge"
   desc "Free disk space by deleting stale Xcode derived data and SwiftPM caches"
   homepage "https://github.com/nikolainobadi/CodePurge-releases"
