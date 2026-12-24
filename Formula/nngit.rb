@@ -1,18 +1,18 @@
 class Nngit < Formula
   desc "Simpler Git commands with safety checks, AI commit messages, and repo activity"
   homepage "https://github.com/nikolainobadi/nngit-releases"
-  version "0.5.0"
+  version "0.5.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/nikolainobadi/nngit-releases/releases/download/0.5.0/nngit-arm64.tar.gz"
-      sha256 "e7c6bc076013cd58de893ab827d09f804834898e183c509ee0582f5cb1c9be66"
+      url "https://github.com/nikolainobadi/nngit-releases/releases/download/0.5.1/nngit-arm64.tar.gz"
+      sha256 "91594e04320ba612c738f4d1f22dfb5d04848a151876e35bbcda0ae97c3f1eee"
     end
 
     on_intel do
-      url "https://github.com/nikolainobadi/nngit-releases/releases/download/0.5.0/nngit-x86_64.tar.gz"
-      sha256 "372b3b11218db5d9f68daedc4b8d293be62697f0f4d55389f6f1ec0d9b2a9310"
+      url "https://github.com/nikolainobadi/nngit-releases/releases/download/0.5.1/nngit-x86_64.tar.gz"
+      sha256 "a9279444b48e3321a5c52eab3ae855c71d18a2653dfd8a93aacf96f504c6bc71"
     end
   end
 
