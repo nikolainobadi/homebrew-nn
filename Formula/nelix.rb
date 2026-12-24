@@ -1,18 +1,18 @@
 class Nelix < Formula
   desc "Organize your life into categories, projects and tasks, and track their status"
   homepage "https://github.com/nikolainobadi/nelix-releases"
-  version "0.0.5"
+  version "0.0.6"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/nikolainobadi/nelix-releases/releases/download/0.0.5/nelix-arm64.tar.gz"
-      sha256 "3a81a143438fb21604094dad60703ad521f035a2d2c516fab4b39bad5cc5e923"
+      url "https://github.com/nikolainobadi/nelix-releases/releases/download/0.0.6/nelix-arm64.tar.gz"
+      sha256 "9b5e3bcc6719d4540c67b824b63fa8262a9b5caa2e46ed7e5f968bab6ab00e87"
     end
 
     on_intel do
-      url "https://github.com/nikolainobadi/nelix-releases/releases/download/0.0.5/nelix-x86_64.tar.gz"
-      sha256 "f3aa6aa36f4c3b705d366ab0404118d7e0c302d6ff1169e9f16aba0f4bbe8f87"
+      url "https://github.com/nikolainobadi/nelix-releases/releases/download/0.0.6/nelix-x86_64.tar.gz"
+      sha256 "6773ea80a00ff2ad3642192a92e74a329d9b469aa627393f44155234ae853a1d"
     end
   end
 
