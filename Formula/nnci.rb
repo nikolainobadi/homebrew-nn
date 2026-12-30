@@ -1,18 +1,18 @@
 class Nnci < Formula
   desc "Tool to manage CI pipelines"
   homepage "https://github.com/nikolainobadi/nnci-releases"
-  version "0.3.0"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/nikolainobadi/nnci-releases/releases/download/0.3.0/nnci-arm64.tar.gz"
-      sha256 "0ae62a3d64810d5142abae1e43e39627a40f184e070b479caa855d12f234f8a9"
+      url "https://github.com/nikolainobadi/nnci-releases/releases/download/0.4.0/nnci-arm64.tar.gz"
+      sha256 "852bcf84e9c2bb1c5aa56e40877457dcb4827aa05cdfeaa9dc4247618430582c"
     end
 
     on_intel do
-      url "https://github.com/nikolainobadi/nnci-releases/releases/download/0.3.0/nnci-x86_64.tar.gz"
-      sha256 "ddf2f0f976e854624e3aff63acc39de6deb8e94f7e9791cea421b1d83bfaf115"
+      url "https://github.com/nikolainobadi/nnci-releases/releases/download/0.4.0/nnci-x86_64.tar.gz"
+      sha256 "954eefdf543d0a1c81c93b06cad4a9effad9a8f65c1a889e6f12e36e32f2e584"
     end
   end
 
