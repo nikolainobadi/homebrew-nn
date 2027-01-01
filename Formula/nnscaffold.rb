@@ -1,20 +1,12 @@
 class Nnscaffold < Formula
   desc "Deterministic code generation for swift projects"
   homepage "https://github.com/nikolainobadi/nnscaffold-releases"
-  version "0.33.0"
+  url "https://github.com/nikolainobadi/nnscaffold-releases/releases/download/0.34.0/nnscaffold.tar.gz"
+  version "0.34.0"
+  sha256 "6d65ba968b2c7159cc6f8f10263c931c40f2cd6066eb6e7b6b55d4f3f8b80c06"
   license "MIT"
 
-  on_macos do
-    on_arm do
-      url "https://github.com/nikolainobadi/nnscaffold-releases/releases/download/0.33.0/nnscaffold-arm64.tar.gz"
-      sha256 "7e0deb6b799f5c1db02ad6303d8cedeeded1588b67456a88b36b15abe1b2ae81"
-    end
-
-    on_intel do
-      url "https://github.com/nikolainobadi/nnscaffold-releases/releases/download/0.33.0/nnscaffold-x86_64.tar.gz"
-      sha256 "1c0896e721a256c0a81e928dc45f51a0e0de0c24102da293987720a26f9e8075"
-    end
-  end
+  depends_on arch: :arm64
 
   def install
     bin.install "nnscaffold"
